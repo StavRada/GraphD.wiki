@@ -27,10 +27,15 @@ in this part i implemented the game with the classes:
 
 ### Now let's see some items from the game : 
 - the pokemon 
+
 ![alt text](https://github.com/StavRada/GraphD/blob/master/data/pok.jpg)
+
 - the agents who chase the Pokemons
+
 ![alt text](https://github.com/StavRada/GraphD/blob/master/data/agent.png)
+
 - the path in level 11 from 24 levels
+
 ![alt text](https://github.com/StavRada/GraphD/blob/master/data/Game.png)
 
 
