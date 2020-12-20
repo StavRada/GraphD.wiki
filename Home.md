@@ -42,8 +42,10 @@ in this part i implemented the game with the classes:
 
 ![alt text](https://github.com/StavRada/GraphD/blob/master/data/Game.png)
 
+### algorithm in this part
 in this part we have to make the agents get the highest scores on every level in the game,
 for that i made algorithms to make the fast agents go fewer steps and eat the pokemons with the high score.
+the algorithm took all the agents and checked which Pokemon were closest that those agents would catch and i used the shortest path algorithm.
 Let's look at a table representing the scores with a number of mooves
 
 ![alt text](https://github.com/StavRada/GraphD/blob/master/data/grade.png)
