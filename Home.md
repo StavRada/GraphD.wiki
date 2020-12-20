@@ -9,16 +9,17 @@ for that i used some alorithm to streamline the game.
 weighted directed graph this is graph that when there is meaning in the direction of a directed edge,
 and there are weights to the nodes and edges.
 
-## the first part of project
+## The first part of project
 in this part i created the graph, in the classes: 
 - DWGraph_DS : The functions are graphed with vertices(nodes),arcs(edges) and sub classes like:
 node data, edge data,edge location.
+the functions are: get node,get edge,add node,remove node,connect and more..
 
-node data
+- DWGraph_Algo : in this class i used the algorithmes: dfs (depth first search),tarajans (strongly connected components)
+for the functions : Is connected,Shortest path.
+there are more functions like: copy,init,save,load.
 
-
-- DWGraph_Algo 
-
+## The second part in this project is "Pokemon Challenge" game 
 
 
 
