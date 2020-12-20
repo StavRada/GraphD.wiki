@@ -2,7 +2,7 @@ Welcome to the project GraphD wiki!
 editor: stav rada
 
 ## about the project
-In this project firs i created a weighted directed graph and second i used it to create a Pokemon game⚡
+In this project first i created a weighted directed graph and second i used it to create a Pokemon game⚡,
 for that i used some alorithm to streamline the game.
 
 ## what is weighted directed graph
@@ -19,8 +19,19 @@ the functions are: get node,get edge,add node,remove node,connect and more..
 for the functions : Is connected,Shortest path.
 there are more functions like: copy,init,save,load.
 
-## The second part in this project is "Pokemon Challenge" game 
+## The second part in this project is "Pokemon Challenge" game
+in this part i implemented the game with the classes:
+- arena : this class represents arena with agents moving on the graph and grabs pokemons that avoid from them.
+- MyFrame : This class represents a very simple GUI class to present a game on a graph.
+- EX2: In this class we run the program i.e. run the game.
 
+### Now let's see some items from the game : 
+- the pokemon 
+![alt text](https://github.com/StavRada/GraphD/blob/master/data/pok.jpg)
+- the agents who chase the Pokemons
+![alt text](https://github.com/StavRada/GraphD/blob/master/data/agent.png)
+- the path in level 11 from 24 levels
+![alt text](https://github.com/StavRada/GraphD/blob/master/data/Game.png)
 
 
 
